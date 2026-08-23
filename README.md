@@ -122,6 +122,7 @@ This validates your installation and ensures all components are properly configu
 - [Omarchy Themes](https://omarchythemes.com/) - Curated collection of 112+ official and community themes for Omarchy with filtering options
 - [Hyprland Wiki](https://wiki.hyprland.org/) - Official Hyprland documentation for customization
 - [Hyprland Themes Collection](https://github.com/hyprland-community/awesome-hyprland) - Community themes and configurations
+- [omarchy-auto-theme](https://github.com/AccursedGalaxy/omarchy-auto-theme) - Wallpaper-based dynamic theming for Omarchy 4.0, where matugen renders a Material You palette from the current wallpaper into a native Omarchy theme
 
 ## Tools & Packages
 
