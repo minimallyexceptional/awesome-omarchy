@@ -142,6 +142,9 @@ Omarchy comes with these essential tools out of the box:
 - `omarchy-chromium-bin` - Omarchy-optimized browser
 - Additional packages available through standard Arch repositories and AUR
 
+### Community Tools
+
+- [SealRun](https://github.com/RobGanon/bsv-ai-security) - Verifies an AI run before it starts and proves it afterwards: checks the exact code bytes against a signed manifest, refuses to launch on tampering, and keeps a hash-chained journal with optional BSV anchoring. Linux-only, stdlib-only Python, research preview.
 ## Tips and Tricks
 
 ### Essential Keyboard Shortcuts
